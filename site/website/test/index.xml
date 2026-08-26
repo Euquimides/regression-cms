@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+	<content-type>/page/category-landing</content-type>
+	<display-template>/templates/web/pages/category-landing.ftl</display-template>
+	<no-template-required/>
+	<merge-strategy>inherit-levels</merge-strategy>
+	<objectGroupId>1c97</objectGroupId>
+	<objectId>1c97d2e4-a4ec-d584-282e-ad8ab20a1042</objectId>
+	<disabled>false</disabled>
+	<file-name>index.xml</file-name>
+	<folder-name>test</folder-name>
+	<internal-name>test</internal-name>
+	<navLabel/>
+	<title_t>test</title_t>
+	<articles_title_t>test</articles_title_t>
+	<placeInNav>false</placeInNav>
+	<orderDefault_f>-1</orderDefault_f>
+	<header_o item-list="true"/>
+	<left_rail_o item-list="true"/>
+	<category_s>style</category_s>
+	<max_articles_i>10</max_articles_i>
+	<createdDate>2026-08-26T18:12:02.774Z</createdDate>
+	<createdDate_dt>2026-08-26T18:12:02.774Z</createdDate_dt>
+	<lastModifiedDate>2026-08-26T18:12:02.774Z</lastModifiedDate>
+	<lastModifiedDate_dt>2026-08-26T18:12:02.774Z</lastModifiedDate_dt>
+</page>
