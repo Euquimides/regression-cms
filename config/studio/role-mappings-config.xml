@@ -57,9 +57,9 @@
         <group name="site_developer">
             <role>developer</role>
         </group>
-        <group name="site_author">
-            <role>author</role>
-        </group>
+        <!--<group name="site_author">-->
+        <!--    <role>author</role>-->
+        <!--</group>-->
         <group name="site_publisher">
             <role>publisher</role>
         </group>
